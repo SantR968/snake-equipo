@@ -1,63 +1,101 @@
-main
-Cambie el codigo y cree una nuvea funcion llamada move_food, esta hace que la comida se mueva al azar mediante el jugador avanza.
+# Snake — Collaborative Python Project
 
-# Snake
+A collaborative implementation of the classic Snake game
+using Python, Turtle and Free Python Games, based on the
+original work by Grant Jenks.
 
-Juego de la víbora desarrollado en Python con Turtle y Free Python Games, basado en el código original de Grant Jenks.
+## Features
 
-## Objetivo
+- Dynamic snake movement.
+- Randomized color selection.
+- Moving food with boundary validation.
+- Collision detection.
+- Real-time keyboard controls.
+- Progressive snake growth.
 
-Controlar la víbora para comer y aumentar su tamaño, evitando chocar con los límites de la ventana o con su propio cuerpo.
+## Technologies
 
-## Requisitos
+- Python 3
+- Turtle Graphics
+- Free Python Games
+- Git
+- GitHub
 
-- Python 3.
-- Turtle disponible en la instalación de Python.
-- Biblioteca Free Python Games.
+## Installation
 
-## Instalación y ejecución
+Clone the repository:
 
-Desde la carpeta del repositorio, crear y activar un ambiente virtual en Windows:
+```bash
+git clone https://github.com/SantR968/snake-equipo.git
+cd snake-equipo
+```
 
-bat
-py -m venv .venv
-.venv\Scripts\activate
+Create a virtual environment on Windows:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
 python -m pip install freegames
 python snake.py
+```
 
+## Controls
 
-## Controles
+| Key | Action |
+|-----|--------|
+| ↑ | Move up |
+| ↓ | Move down |
+| ← | Move left |
+| → | Move right |
 
-Usar las flechas del teclado para cambiar la dirección de la víbora.
-
-## Modificaciones
+## Individual Contributions
 
 ### Santiago Román Villalobos Bolaños
 
-- Agregó una lista de cinco colores: verde, azul, morado, naranja y negro.
-- Implementó la selección aleatoria de dos colores distintos mediante `sample`.
-- Asignó un color a la víbora y otro a la comida al iniciar cada partida.
-- Excluyó el rojo de la selección de colores.
+- Designed a five-color palette for game elements.
+- Implemented randomized color selection using random.sample().
+- Ensured distinct colors for the snake and food in each session.
+- Reserved red for collision indicators.
+- Integrated team contributions through GitHub pull requests.
 
-Los colores pueden repetirse entre partidas, pero la víbora y la comida tienen colores distintos dentro de una misma partida.
+### Team Member
 
-### Compañera de equipo
+- Implemented randomized food movement.
+- Developed boundary validation for food positioning.
+- Introduced dynamic gameplay behavior through the move_food() function.
 
-- Implementó el movimiento aleatorio de la comida, un paso a la vez.
-- Limitó su movimiento para evitar que salga de la ventana.
+## Collaborative Development
 
-## Comprobación del funcionamiento
+This project followed a fork-based GitHub workflow.
 
-- Abrir varias partidas y comprobar que la víbora y la comida tengan colores diferentes.
-- Verificar que la comida se mueva y permanezca dentro de los límites.
-- Comprobar que la víbora crezca al comer y que las colisiones sigan funcionando.
+- Independent development through repository forks.
+- Version control with Git.
+- Feature integration through pull requests.
+- Collaborative source code management.
 
-## Trabajo colaborativo
+## Manual Testing
 
-Se trabajó con un repositorio principal y un fork, sin acceso de colaborador. Los cambios se registraron mediante commits y se integraron mediante pull requests.
+- Verify that snake and food colors are distinct.
+- Verify that food remains inside the game boundaries.
+- Verify snake growth after collecting food.
+- Verify wall and self-collision detection.
+- Verify keyboard responsiveness.
 
-## Código de referencia
+## Learning Outcomes
 
-Grant Jenks, Free Python Games:
-https://grantjenks.com/docs/freegames/snake.html
- main
+- Event-driven programming.
+- Randomization algorithms.
+- Coordinate-based movement.
+- Conditional logic.
+- Collaborative software development.
+- Version control.
+
+## Original Source
+
+Based on Free Python Games by Grant Jenks.
+
+[Original Snake Implementation](https://grantjenks.com/docs/freegames/snake.html)
+
+## Project Type
+
+Academic collaborative programming project.
