@@ -1,101 +1,25 @@
-# Snake — Collaborative Python Project
+# Snake | Collaborative Python project
 
-A collaborative implementation of the classic Snake game
-using Python, Turtle and Free Python Games, based on the
-original work by Grant Jenks.
+Catch moving food with the arrow keys. Each catch adds one point and one segment. Red marks a collision. Press **R** to restart.
 
-## Features
+## Run on Windows
 
-- Dynamic snake movement.
-- Randomized color selection.
-- Moving food with boundary validation.
-- Collision detection.
-- Real-time keyboard controls.
-- Progressive snake growth.
+In PowerShell, open the project folder. Use Python 3.10+ with Tk support.
 
-## Technologies
+    python -m pip install freegames==2.5.3
+    python -m unittest -v
+    python snake.py
 
-- Python 3
-- Turtle Graphics
-- Free Python Games
-- Git
-- GitHub
+## Team credits
 
-## Installation
+The original project notes credit Santiago Román Villalobos Bolaños (@SantR968) with sampling two distinct colors per round from a five-color palette, reserving red for collisions. He merged [pull request 1](https://github.com/SantR968/snake-equipo/pull/1).
 
-Clone the repository:
+Teammate @a01665964-web contributed random food movement and boundary checks through a fork.
 
-```bash
-git clone https://github.com/SantR968/snake-equipo.git
-cd snake-equipo
-```
+Based on [Free Python Games by Grant Jenks](https://grantjenks.com/docs/freegames/snake.html).
 
-Create a virtual environment on Windows:
+## Portfolio revision
 
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install freegames
-python snake.py
-```
+This AI-assisted revision restores both documented features, separates game state from Turtle drawing, and adds a restart key. Food skips blocked steps. Nine tests cover game logic without opening a window.
 
-## Controls
-
-| Key | Action |
-|-----|--------|
-| ↑ | Move up |
-| ↓ | Move down |
-| ← | Move left |
-| → | Move right |
-
-## Individual Contributions
-
-### Santiago Román Villalobos Bolaños
-
-- Designed a five-color palette for game elements.
-- Implemented randomized color selection using random.sample().
-- Ensured distinct colors for the snake and food in each session.
-- Reserved red for collision indicators.
-- Integrated team contributions through GitHub pull requests.
-
-### Team Member
-
-- Implemented randomized food movement.
-- Developed boundary validation for food positioning.
-- Introduced dynamic gameplay behavior through the move_food() function.
-
-## Collaborative Development
-
-This project followed a fork-based GitHub workflow.
-
-- Independent development through repository forks.
-- Version control with Git.
-- Feature integration through pull requests.
-- Collaborative source code management.
-
-## Manual Testing
-
-- Verify that snake and food colors are distinct.
-- Verify that food remains inside the game boundaries.
-- Verify snake growth after collecting food.
-- Verify wall and self-collision detection.
-- Verify keyboard responsiveness.
-
-## Learning Outcomes
-
-- Event-driven programming.
-- Randomization algorithms.
-- Coordinate-based movement.
-- Conditional logic.
-- Collaborative software development.
-- Version control.
-
-## Original Source
-
-Based on Free Python Games by Grant Jenks.
-
-[Original Snake Implementation](https://grantjenks.com/docs/freegames/snake.html)
-
-## Project Type
-
-Academic collaborative programming project.
+Manual check: press Left first to catch the food at the center. The title should show one point. Press R to return to the starting position with zero points.
